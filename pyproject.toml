@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "portlatch"
+version = "0.1.0"
+description = "Build and inspect MCP servers in plain Python. Supports the stateless 2026-07-28 Model Context Protocol and older clients, makes schemas from type hints, and reviews any server's tools. Zero dependencies."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["mcp", "mcp-server", "model-context-protocol", "ai-agents", "tool-calling", "json-rpc", "mcp-inspector", "llm-tools", "python"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/portlatch"
+
+[project.scripts]
+portlatch = "portlatch.cli:main"
+
+[tool.ruff]
+line-length = 125
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
